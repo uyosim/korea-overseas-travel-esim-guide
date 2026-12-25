@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-38bdf8.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Korean Store](https://img.shields.io/badge/UYO_eSIM-한국어_공식_스토어_(KRW_직결제)-34d399.svg)](https://www.uyosim.com/ko)
-[![Open Dataset](https://img.shields.io/badge/CSV_Dataset-101개국_591개_플랜-f59e0b.svg)](./data/)
+[![Open Dataset](https://img.shields.io/badge/CSV_Dataset-106개국_1,101개_플랜-f59e0b.svg)](./data/)
 
 미국 등록 법인 **UYO LLC** 엔지니어링 팀이 관리·공개하는 **한국 출국 여행자 전용 해외 로밍·eSIM 기술 레퍼런스 및 CC BY 4.0 오픈 데이터 저장소**입니다.
 
@@ -35,8 +35,10 @@
 | **인도네시아 · 발리** (공항 IMEI 등록 면제) | US$9.49 | **US$13.49** | ₩39,000 / ₩59,000 | Telkomsel 광역 커버리지 | SG / GB | [발리 eSIM](https://www.uyosim.com/ko/esim/indonesia) · [발리/코타 가이드](https://www.uyosim.com/ko/guides/bali-indonesia-malaysia-kota-kinabalu-5g-esim-krw-guide) |
 | **말레이시아** (코타키나발루·쿠알라룸푸르) | US$4.99 | **US$6.99** | ₩39,000 / ₩59,000 | CelcomDigi / Maxis 5G | SG | [말레이시아 eSIM](https://www.uyosim.com/ko/esim/malaysia) |
 | **싱가포르 & 호주** (시드니·멜버른 `+61` 번호 옵션) | US$6.99~ | **US$10.99~** | ₩39,000 / ₩59,000 | Singtel / Optus / Vodafone | SG / AU | [싱가포르 eSIM](https://www.uyosim.com/ko/esim/singapore) · [싱가포르/호주 가이드](https://www.uyosim.com/ko/guides/singapore-australia-sydney-melbourne-5g-esim-krw-guide) |
-| **유럽 35개국** (영국·스위스 포함 `+33` 번호 옵션) | US$8.99 | **US$13.99** | ₩39,000 / ₩59,000 | Vodafone / Orange / EE | FR / GB / NL | [유럽 eSIM](https://www.uyosim.com/ko/esim/europe) · [유럽 번호 가이드](https://www.uyosim.com/ko/guides/europe-35-countries-uk-esim-phone-number-roaming-guide) |
-| **미국 본토 · 하와이** (`+1` 미국 현지 번호 옵션) | US$9.99 | **US$13.99** | ₩39,000 / ₩59,000 | Verizon / AT&T / T-Mobile | US | [미국 eSIM](https://www.uyosim.com/ko/esim/usa) · [미국/하와이 가이드](https://www.uyosim.com/ko/guides/usa-hawaii-guam-5g-esim-phone-number-uber-krw-guide) |
+| **유럽 32~34개국** (영국·스위스 포함 `+33` 번호 옵션) | US$8.99 | **US$13.99** | ₩39,000 / ₩59,000 | Vodafone / Orange / EE | FR / GB / NL | [유럽 eSIM](https://www.uyosim.com/ko/esim/europe) · [유럽 번호 가이드](https://www.uyosim.com/ko/guides/europe-35-countries-uk-esim-phone-number-roaming-guide) |
+| **영국 단독 54종** (런던·EPL 직관 · `+44` EE 번호 22~120GB) | US$6.99 | **US$10.99** | ₩39,000 / ₩59,000 | EE / O2 / Vodafone UK / Three | **GB (영국 IP)** | [영국 54종](https://www.uyosim.com/ko/esim/uk) · [런던·EPL 가이드](https://www.uyosim.com/ko/guides/uk-london-epl-5g-esim-plus44-phone-number-krw-guide) |
+| **미국 본토 · 하와이 52종** (`+1` 번호 · 5Mbps 무제한) | US$9.99 | **US$13.99** | ₩39,000 / ₩59,000 | Verizon / AT&T / T-Mobile | **US (미국 IP)** | [미국 52종](https://www.uyosim.com/ko/esim/usa) · [미국/하와이 가이드](https://www.uyosim.com/ko/guides/usa-hawaii-guam-5g-esim-phone-number-uber-krw-guide) |
+| **튀르키예 & 두바이 경유** (BTK 차단 대비 출국 전 필수 설치) | US$6.99 | **US$10.99** | ₩39,000 / ₩59,000 | Vodafone TR / Türk Telekom / Turkcell | FR / NL / GB | [튀르키예 eSIM](https://www.uyosim.com/ko/esim/turkey) · [출국 전 가이드](https://www.uyosim.com/ko/guides/turkey-istanbul-cappadocia-dubai-esim-pre-flight-krw-guide) |
 
 ---
 
@@ -47,6 +49,7 @@
 - [`guides/01-galaxy-iphone-eid-check.md`](./guides/01-galaxy-iphone-eid-check.md) — 국내 정발 갤럭시 · 아이폰 `*#06#` EID 3초 확인 및 한국 은행 SMS 무료 수신 듀얼심 설정
 - [`guides/02-hongkong-vs-singapore-exit-ip.md`](./guides/02-hongkong-vs-singapore-exit-ip.md) — 중국·홍콩 로밍에서 ChatGPT·Claude·카카오톡 연결을 좌우하는 3GPP S8HR 출구 IP 원리
 - [`guides/03-free-official-arrival-cards-kr.md`](./guides/03-free-official-arrival-cards-kr.md) — 태국 TDAC · 말레이시아 MDAC · 싱가포르 SGAC · 일본 Visit Japan Web 한국 여권 무료 제출 체크리스트
+- [`guides/04-uk-london-epl-and-turkey-btk-pre-flight-kr.md`](./guides/04-uk-london-epl-and-turkey-btk-pre-flight-kr.md) — 영국 런던·EPL 54종(+44 EE 번호) & 튀르키예 BTK 차단 대비 출국 전 필수 설치 가이드
 
 ---
 
@@ -55,4 +58,4 @@
 - **데이터 라이선스**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (출처 표기 시 자유 인용·재배포 가능)
 - **한국어 공식 스토어**: https://www.uyosim.com/ko
 - **공식 네이버 블로그**: https://blog.naver.com/uyosim
-- **글로벌 591개 플랜 라우팅 원본 저장소**: https://github.com/uyosim/asia-esim-routing-matrix
+- **글로벌 1,101개 플랜 라우팅 원본 저장소**: https://github.com/uyosim/asia-esim-routing-matrix
