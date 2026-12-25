@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="kVSsaXly4Gn7jatrD5fQmjpsvKmBpn927RgBXVSuBCc" />
+  <meta name="msvalidate.01" content="1A1647E165B34BD46C76637517FA1AF2" />
+  <title>[2026 상하이 5G 107Mbps 실측] 중국 무비자 여행·출장에서 카톡은 되는데 ChatGPT·Claude·틱톡(TikTok)이 막히는 이유 (홍콩 IP vs 싱가포르 출구)</title>
+  <meta name="description" content="중국 상하이·칭다오·베이징 여행에서 저가 로밍 이심(eSIM) 사용 시 카카오톡·인스타는 되는데 ChatGPT, Claude, Gemini, 틱톡(TikTok)이 지역 차단되는 원인은 홍콩(HK) 출구 IP 때문입니다. 상하이 순수 5G 107Mbps 실측 14개 앱 검증 데이터 및 원화(KRW)·카카오페이 직결제 비교." />
+  <link rel="canonical" href="https://uyosim.github.io/korea-overseas-travel-esim-guide/china-chatgpt-claude-tiktok/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "[상하이 5G 107Mbps 실측] 중국 여행·출장에서 카톡은 되는데 ChatGPT·Claude·틱톡이 막히는 이유 (홍콩 로밍 IP vs 싱가포르 게이트웨이)",
+        "description": "3GPP S8HR 국제 로밍 이심의 홍콩 PGW 출구(HK IP)와 싱가포르 PGW 출구(SG IP) 아키텍처 차이 및 상하이 5G 107Mbps 14개 앱 실기기 벤치마크.",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "ko",
+        "author": { "@type": "Organization", "name": "UYO eSIM 엔지니어링 팀 (UYO LLC)", "url": "https://www.uyosim.com/ko" },
+        "mainEntityOfPage": "https://uyosim.github.io/korea-overseas-travel-esim-guide/china-chatgpt-claude-tiktok/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "왜 시중의 많은 중국 여행 이심(eSIM)에서 카카오톡과 인스타그램은 되는데 ChatGPT, Claude, 틱톡은 접속이 안 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "시중 저가 중국 이심의 대다수는 홍콩 통신사 게이트웨이(홍콩 IP)를 통해 인터넷으로 나갑니다. 홍콩에서는 카톡과 인스타가 작동하지만, OpenAI(ChatGPT), Anthropic(Claude), Google Gemini 및 글로벌 틱톡(TikTok)은 홍콩 IP를 서비스 제한 지역으로 차단하고 있습니다. 싱가포르(SG) 및 영국(GB) 비홍콩 게이트웨이를 사용하는 UYO 중국 5G eSIM은 카톡·유튜브는 물론 ChatGPT·Claude·틱톡까지 별도 설정 없이 바로 작동합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "상하이 5G 실기기 테스트 속도와 검증된 앱 목록은 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026년 12월 19~20일 상하이 현지에서 Wi-Fi를 끈 순수 5G 셀룰러(China Mobile 5G + 싱가포르 국제 게이트웨이)로 측정한 결과 다운로드 107Mbps, 패킷 손실 0%를 기록했으며 카카오톡, 네이버, 구글 지도, 유튜브, 인스타그램, 스레드, X, 틱톡, ChatGPT, Claude, Gemini, Grok 등 14개 앱의 정상 작동을 캡처 검증했습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; --warn:#f87171; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+    .wrap { max-width:1040px; margin:0 auto; padding:34px 20px 68px; }
+    .nav { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+    .nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 12px; border-radius:999px; background:rgba(52,211,153,.16); color:var(--ok); font-size:12px; font-weight:700; }
+    h1 { font-size:clamp(22px,3.5vw,33px); line-height:1.34; margin:14px 0; }
+    h2 { font-size:20px; margin:32px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:20px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .stat { font-size:26px; font-weight:700; color:var(--ok); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+    th, td { padding:11px 14px; border-bottom:1px solid var(--line); }
+    th { background:#182332; color:var(--muted); font-size:12px; }
+    .ok { color:var(--ok); font-weight:700; }
+    .bad { color:var(--warn); font-weight:700; }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← 한국어 해외 eSIM 오픈 가이드 홈</a> ·
+      <a href="https://www.uyosim.com/ko/esim/china">UYO 중국 본토 5G eSIM (원화·카카오페이)</a> ·
+      <a href="https://www.uyosim.com/ko/tests/china">상하이 5G 107Mbps 14개 앱 실측 로그</a> ·
+      <a href="https://uyosim.github.io/asia-esim-routing-matrix/ko/">1,101개 플랜 출구 IP 매트릭스</a>
+    </nav>
+
+    <span class="badge">상하이 순수 5G 실기기 측정 (2026.12.19~20) · 107 Mbps · 패킷 손실 0% · CC BY 4.0</span>
+    <h1>중국 무비자 여행·출장에서 "카톡은 되는데 ChatGPT·Claude·틱톡이 막히는 이유" — 홍콩 로밍 IP 함정 vs 싱가포르 게이트웨이 실측</h1>
+    <p>상하이 주말 여행, 칭다오, 베이징, 장가계 등 한국인의 중국 무비자 방문이 급증하면서 가장 많이 겪는 당황스러운 문제가 있습니다. 바로 <strong>"출국 전 구매한 중국 로밍 이심으로 카카오톡과 인스타그램은 잘 되는데, 정작 메뉴판 번역이나 업무에 꼭 필요한 ChatGPT·Claude·Gemini와 틱톡(TikTok)을 켜면 '지원하지 않는 국가/지역(Unsupported country)'이라며 차단되는 현상"</strong>입니다.</p>
+
+    <div class="grid">
+      <div class="card"><div class="stat">107 Mbps</div><p>상하이 순수 5G 셀룰러(Wi-Fi OFF) Cloudflare 실측 다운로드 속도</p></div>
+      <div class="card"><div class="stat">14개 앱 캡처</div><p>카톡·네이버·유튜브·구글 지도 + ChatGPT·Claude·Gemini·틱톡 전원 통과</p></div>
+      <div class="card"><div class="stat">비홍콩 SG 출구</div><p>홍콩(HK) IP를 거치지 않는 싱가포르·영국 국제 캐리어 게이트웨이</p></div>
+      <div class="card"><div class="stat">원화 KRW 직결제</div><p>카카오페이·네이버페이 확정 금액 결제 (달러 이중환전 DCC 수수료 0원)</p></div>
+    </div>
+
+    <h2>1. 네트워크 원인: 시중 저가 중국 이심 80%가 사용하는 '홍콩 게이트웨이(HK IP)'</h2>
+    <p>로밍 eSIM은 중국 현지 5G 기지국(China Mobile / China Unicom)에 붙은 뒤, 발급 통신사의 <strong>해외 데이터 출구 게이트웨이(3GPP S8HR PGW)</strong>를 거쳐 외부 인터넷으로 나갑니다. 국내외 저가 중국 이심 대부분은 단가가 저렴한 <strong>홍콩(<code>loc=HK</code>)</strong> 망을 출구로 쓰는데, <strong>OpenAI(ChatGPT), Anthropic(Claude), Google Gemini, 그리고 글로벌 틱톡(TikTok)은 모두 홍콩 IP에서의 접속을 공식 차단</strong>하고 있습니다.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>주요 앱 / 서비스</th>
+            <th>중국 호텔·공항 Wi-Fi</th>
+            <th>일반 저가 중국 로밍 이심 (홍콩 <code>HK</code> 출구)</th>
+            <th><a href="https://www.uyosim.com/ko/esim/china">UYO 중국 5G eSIM</a> (싱가포르 <code>SG</code> 출구)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>ChatGPT · Claude · Google Gemini · Grok</strong></td>
+            <td class="bad">× 접속 불가</td>
+            <td class="bad">× 지역 제한 차단 (홍콩 IP 미지원)</td>
+            <td class="ok">◎ 별도 설정 없이 즉시 작동 (상하이 5G 실측 완료)</td>
+          </tr>
+          <tr>
+            <td><strong>틱톡 (TikTok 글로벌 버전)</strong></td>
+            <td class="bad">× 접속 불가</td>
+            <td class="bad">× 이용 불가 (홍콩 서비스 종료 지역)</td>
+            <td class="ok">◎ 피드 시청·영상 업로드 풀스피드 지원</td>
+          </tr>
+          <tr>
+            <td><strong>카카오톡 · 네이버 · 유튜브 · 인스타그램 · 구글 지도</strong></td>
+            <td class="bad">× 접속 불가</td>
+            <td>○ 작동</td>
+            <td class="ok">◎ 107 Mbps 초고속 작동 (4K 영상·보이스톡 원활)</td>
+          </tr>
+          <tr>
+            <td><strong>알리페이(Alipay) · 위챗페이 · 고덕지도 · 디디(DiDi)</strong></td>
+            <td>○ 작동</td>
+            <td>○ 작동</td>
+            <td class="ok">◎ 회선 전환 없이 동시에 QR 결제 가능</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. SKT·KT·U+ 로밍 vs 홍콩 경유 저가 이심 vs UYO 싱가포르 출구 5G eSIM 비교</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>비교 항목</th>
+            <th>통신 3사 로밍 (SKT baro·KT·U+)</th>
+            <th>일반 일일 무제한 FUP / 홍콩 출구 이심</th>
+            <th><a href="https://www.uyosim.com/ko/esim/china">UYO 중국 5G eSIM (원화 직결제)</a></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>요금 (5~10GB 기준)</strong></td>
+            <td>6GB ₩39,000 / 12GB ₩59,000</td>
+            <td>₩12,000~₩28,000 (홍콩 출구 다수)</td>
+            <td><strong>1GB US$2.99 · 5GB/30일 US$9.99 · 10GB/30일 US$12.99</strong> (원화 확정가 결제)</td>
+          </tr>
+          <tr>
+            <td><strong>노트북 핫스팟 제한</strong></td>
+            <td>제공량 내 허용</td>
+            <td>일일 500MB~1GB 이후 저속 제한 빈번</td>
+            <td class="ok"><strong>정량 플랜 일일 500MB 제한 없는 전 용량 고속 핫스팟</strong></td>
+          </tr>
+          <tr>
+            <td><strong>가족·부모님 대리구매</strong></td>
+            <td>회선별 개별 가입</td>
+            <td>전용 앱 회원가입 필요</td>
+            <td class="ok"><strong>앱·회원가입 없이 웹 20초 QR 발송 (2매 5% · 3~5매 10% 자동 할인)</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. 중국 출국 전 필수 실측 데이터 및 한국어 가이드</h2>
+    <ul>
+      <li><strong>상하이 5G 107Mbps 14개 앱 실기기 캡처 아카이브:</strong> <a href="https://www.uyosim.com/ko/tests/china">https://www.uyosim.com/ko/tests/china</a></li>
+      <li><strong>중국 무비자·출장 5G eSIM 전체 요금표 (원화·카카오페이·네이버페이):</strong> <a href="https://www.uyosim.com/ko/esim/china">https://www.uyosim.com/ko/esim/china</a> (특집 페이지: <a href="https://www.uyosim.com/ko/china-travel">https://www.uyosim.com/ko/china-travel</a>)</li>
+      <li><strong>필독 실전 가이드:</strong>
+        <ul>
+          <li><a href="https://www.uyosim.com/ko/guides/chatgpt-claude-gemini-in-china-esim-guide">중국 출장·여행에서 ChatGPT · Claude · Gemini 그대로 쓰는 법 (5G 실측)</a></li>
+          <li><a href="https://www.uyosim.com/ko/guides/china-esim-hong-kong-vs-singapore-exit-ip">왜 어떤 중국 eSIM은 카톡은 되는데 ChatGPT와 틱톡은 막힐까? (홍콩 vs 싱가포르 출구 IP)</a></li>
+          <li><a href="https://www.uyosim.com/ko/guides/china-korea-sms-otp-verification-dual-sim-guide">중국에서 한국 010 카드·은행 인증문자(SMS OTP) 0원 무료 수신 듀얼심 설정</a></li>
+          <li><a href="https://www.uyosim.com/ko/guides/shanghai-qingdao-zhangjiajie-china-esim-parents-guide">상하이·칭다오 무비자 &amp; 장가계 부모님 효도여행 2~5매 대리구매 가이드</a></li>
+        </ul>
+      </li>
+      <li><strong>무료 도구:</strong> <a href="https://www.uyosim.com/ko/tools/roaming-bill-calculator">통신 3사 로밍 요금 절감 계산기</a> · <a href="https://www.uyosim.com/ko/tools/asia-app-checker">중국·아시아 여행 앱 호환성 체커</a></li>
+    </ul>
+
+    <footer>
+      Published by <a href="https://www.uyosim.com/ko">UYO eSIM 코리아 스토어</a> (UYO LLC, Missouri, USA) under CC BY 4.0 Open Data License.
+    </footer>
+  </main>
+</body>
+</html>
