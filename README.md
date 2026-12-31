@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-38bdf8.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Korean Store](https://img.shields.io/badge/UYO_eSIM-한국어_공식_스토어_(KRW_직결제)-34d399.svg)](https://www.uyosim.com/ko)
-[![Open Dataset](https://img.shields.io/badge/CSV_Dataset-106개국_1,101개_플랜-f59e0b.svg)](./data/)
+[![Open Dataset](https://img.shields.io/badge/CSV_Dataset-136개국_2,388개_플랜-f59e0b.svg)](./data/)
 
 미국 등록 법인 **UYO LLC** 엔지니어링 팀이 관리·공개하는 **한국 출국 여행자 전용 해외 로밍·eSIM 기술 레퍼런스 및 CC BY 4.0 오픈 데이터 저장소**입니다.
 
@@ -31,7 +31,7 @@
 | **베트남** (다낭·나트랑·푸꾸옥) | US$6.99 | **US$9.99** | ₩39,000 / ₩59,000 | Viettel / Vinaphone | SG / GB | [베트남 eSIM](https://www.uyosim.com/ko/esim/vietnam) · [동남아 가이드](https://www.uyosim.com/ko/guides/vietnam-danang-thailand-bangkok-esim-comparison-guide) |
 | **대만** (타이베이·가오슝 무실명) | US$7.99 | **US$12.49** | ₩39,000 / ₩59,000 | Taiwan Mobile (여권 eKYC 생략) | SG | [대만 eSIM](https://www.uyosim.com/ko/esim/taiwan) · [가이드](https://www.uyosim.com/ko/guides/taiwan-taipei-kaohsiung-esim-no-id-upload-krw-guide) |
 | **홍콩 · 마카오** (무실명 · 홍콩 내 ChatGPT 지원) | US$11.99 | **US$14.99** | ₩39,000 / ₩59,000 | CSL / 3HK / CTM | **SG (비홍콩 출구)** | [중화권 통합](https://www.uyosim.com/ko/esim/china-hong-kong-macau) · [가이드](https://www.uyosim.com/ko/guides/hong-kong-macau-cotai-no-id-upload-5g-esim-krw-guide) |
-| **중국 본토** (상하이·칭다오·장가계 107Mbps 실측) | US$9.49 | **US$11.99** | ₩39,000 / ₩59,000 | 차이나모바일 / 유니콤 / 텔레콤 | **SG / GB (비홍콩)** | [중국 eSIM](https://www.uyosim.com/ko/esim/china) · [실측 캡처](https://www.uyosim.com/ko/tests/china) |
+| **중국 본토** (상하이·칭다오·장가계 107Mbps 실측) | US$9.99 | **US$14.99** | ₩39,000 / ₩59,000 | 차이나모바일 / 유니콤 / 텔레콤 | **SG / GB (비홍콩)** | [중국 eSIM](https://www.uyosim.com/ko/esim/china) · [실측 캡처](https://www.uyosim.com/ko/tests/china) |
 | **인도네시아 · 발리** (공항 IMEI 등록 면제) | US$9.49 | **US$13.49** | ₩39,000 / ₩59,000 | Telkomsel 광역 커버리지 | SG / GB | [발리 eSIM](https://www.uyosim.com/ko/esim/indonesia) · [발리/코타 가이드](https://www.uyosim.com/ko/guides/bali-indonesia-malaysia-kota-kinabalu-5g-esim-krw-guide) |
 | **말레이시아** (코타키나발루·쿠알라룸푸르) | US$4.99 | **US$6.99** | ₩39,000 / ₩59,000 | CelcomDigi / Maxis 5G | SG | [말레이시아 eSIM](https://www.uyosim.com/ko/esim/malaysia) |
 | **싱가포르 & 호주** (시드니·멜버른 `+61` 번호 옵션) | US$6.99~ | **US$10.99~** | ₩39,000 / ₩59,000 | Singtel / Optus / Vodafone | SG / AU | [싱가포르 eSIM](https://www.uyosim.com/ko/esim/singapore) · [싱가포르/호주 가이드](https://www.uyosim.com/ko/guides/singapore-australia-sydney-melbourne-5g-esim-krw-guide) |
@@ -50,6 +50,7 @@
 - [`guides/02-hongkong-vs-singapore-exit-ip.md`](./guides/02-hongkong-vs-singapore-exit-ip.md) — 중국·홍콩 로밍에서 ChatGPT·Claude·카카오톡 연결을 좌우하는 3GPP S8HR 출구 IP 원리
 - [`guides/03-free-official-arrival-cards-kr.md`](./guides/03-free-official-arrival-cards-kr.md) — 태국 TDAC · 말레이시아 MDAC · 싱가포르 SGAC · 일본 Visit Japan Web 한국 여권 무료 제출 체크리스트
 - [`guides/04-uk-london-epl-and-turkey-btk-pre-flight-kr.md`](./guides/04-uk-london-epl-and-turkey-btk-pre-flight-kr.md) — 영국 런던·EPL 54종(+44 EE 번호) & 튀르키예 BTK 차단 대비 출국 전 필수 설치 가이드
+- [`guides/05-long-term-365-day-reloadable-esim-non-hk-exit-kr.md`](./guides/05-long-term-365-day-reloadable-esim-non-hk-exit-kr.md) — 365일·180일 장기 해외 eSIM 16종 비교 & 재설치 없는 동일 ICCID 재충전 가이드 ([웹페이지](https://uyosim.github.io/korea-overseas-travel-esim-guide/long-term-365-day-esim/) · [공식 장기 허브](https://www.uyosim.com/ko/esim/long-term))
 
 ---
 
@@ -57,5 +58,5 @@
 
 - **데이터 라이선스**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (출처 표기 시 자유 인용·재배포 가능)
 - **한국어 공식 스토어**: https://www.uyosim.com/ko
-- **공식 네이버 블로그**: https://blog.naver.com/uyosim
-- **글로벌 1,101개 플랜 라우팅 원본 저장소**: https://github.com/uyosim/asia-esim-routing-matrix
+- **공식 한국어 기술 블로그**: https://uyoesim.tistory.com · https://velog.io/@uyosim
+- **글로벌 2,388개 플랜 라우팅 원본 저장소**: https://github.com/uyosim/asia-esim-routing-matrix
